@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Greeting App</title>
+    <meta name="description" content="A simple full-stack greeting application with a celebration effect.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <h1>Welcome</h1>
+        <p class="subtitle">Enter your name to receive a personalized greeting.</p>
+        
+        <form id="greeting-form">
+            <input type="text" id="name-input" placeholder="Enter your name" required autocomplete="off">
+            <button type="submit" id="submit-btn" aria-label="Submit Name">Say Hello</button>
+        </form>
+        
+        <div id="greeting-message" class="hidden"></div>
+    </div>
+
+    <!-- canvas-confetti library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
